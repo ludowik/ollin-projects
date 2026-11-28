@@ -9,8 +9,8 @@ func draw()
                 math.cos(angle),
                 math.sin(angle),
                 elapsedTime/10)
-            points.add(math.cos(angle) * r)
-            points.add(math.sin(angle) * r)        
+            points.push(math.cos(angle) * r)
+            points.push(math.sin(angle) * r)        
         end
         gfx.strokeSize(math.map(R, 0, W/5, .5, 7))
         gfx.polygon(points)

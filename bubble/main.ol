@@ -52,5 +52,5 @@ func draw()
 end
 
 func mouse.moved(x, y)
-    bubbles.insert(Bubble(x, y))
+    bubbles.push(Bubble(x, y))
 end
